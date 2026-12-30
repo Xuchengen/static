@@ -7,4 +7,7 @@ payload:
  - DOMAIN-SUFFIX,coinbase.com
  # 游戏
  - DOMAIN-SUFFIX,cryzen.io
+ # Rithmic
+ - DOMAIN-SUFFIX,rithmic.com
+ - DOMAIN-SUFFIX,rithmic.net
  
